@@ -13,6 +13,7 @@ Thumbs.db
 # Ignore environment files
 .env
 .env.*
+.dev.vars
 
 # Ignore log files
 *.log
@@ -21,4 +22,10 @@ Thumbs.db
 .vscode/
 
 # Ignore Claude-related files
-.cluade
+.claude/
+
+# Ignore Wrangler local state (account/cache data)
+.wrangler/
+
+# Ignore local settings files
+settings.local.json
